@@ -27,6 +27,6 @@ def unrealised_pnl(portfolio: Portfolio, prices: dict[str, Decimal]) -> Decimal:
 
     return total
 
-
+    
 
     
