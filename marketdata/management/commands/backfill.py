@@ -13,7 +13,7 @@ class Command(BaseCommand):
         provider = AlpacaProvider()
 
         now = datetime.now(tz=timezone.utc)
-        end = int((now - timedelta(days=1)).timestamp()) # Alpaca free tier rejects SIP data thats newer than 15 min (403) and todays daily bar wont be complete until close. 
+        end = int((now - timedelta(days=4)).timestamp()) # Alpaca free tier rejects SIP data thats newer than 15 min (403) and todays daily bar wont be complete until close. 
         start = int((now - timedelta(days=730)).timestamp()) 
 
         for shape in provider.available_instruments():
